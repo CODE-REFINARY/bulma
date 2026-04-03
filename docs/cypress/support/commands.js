@@ -9,7 +9,7 @@
 // ***********************************************
 //
 //
-// -- This is a parent command --
+// -- This is a collection command --
 // Cypress.Commands.add('login', (email, password) => { ... })
 //
 //

@@ -24274,7 +24274,7 @@ hands-holding-child:
       - give
       - help
       - hold
-      - parent
+      - collection
       - protect
   unicode: e4fa
   voted: false
@@ -35030,7 +35030,7 @@ person-breastfeeding:
       - infant
       - mother
       - nutrition
-      - parent
+      - collection
       - sustenance
       - uer
   unicode: e53a
@@ -35659,7 +35659,7 @@ person-pregnant:
       - baby
       - birth
       - child
-      - parent
+      - collection
       - pregnant
       - pregnant woman
       - uer

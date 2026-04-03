@@ -48,8 +48,8 @@ describe("Grid/Tiles", () => {
     });
   });
 
-  it("has a correct parent Tile", () => {
-    cy.get("#tile-parent").then(($) => {
+  it("has a correct collection Tile", () => {
+    cy.get("#tile-collection").then(($) => {
       const cs = window.getComputedStyle($[0]);
       expect(cs.padding).to.equal("12px");
     });

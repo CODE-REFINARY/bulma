@@ -19805,7 +19805,7 @@ hands-holding-child:
       - give
       - help
       - hold
-      - parent
+      - collection
       - protect
   styles:
     - solid
@@ -28576,7 +28576,7 @@ person-breastfeeding:
       - infant
       - mother
       - nutrition
-      - parent
+      - collection
       - sustenance
       - uer
   styles:
@@ -29085,7 +29085,7 @@ person-pregnant:
       - baby
       - birth
       - child
-      - parent
+      - collection
       - pregnant
       - pregnant woman
       - uer
